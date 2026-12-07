@@ -2,6 +2,7 @@
 __pycache__/
 *.py[cod]
 .env
+.ruff_cache/
 chroma_db/
 data/uploads/
 .streamlit/

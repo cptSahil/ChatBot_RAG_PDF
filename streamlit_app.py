@@ -1,7 +1,8 @@
+import os
 import requests
 import streamlit as st
 
-API_URL = "http://127.0.0.1:8000/api"
+API_URL = os.getenv("API_URL", "http://127.0.0.1:8000/api")
 
 st.set_page_config(page_title="PDF RAG Chatbot", page_icon="📚")
 st.title("📚 PDF Question Answering Chatbot")
